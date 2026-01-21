@@ -66,6 +66,44 @@ This project engineers a scalable candidate ranking engine to address the ineffi
       <img src="Slides/Slide10.PNG" alt="Slide 10" width="100%">
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="Slides/Slide11.PNG" alt="Slide 11" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="Slides/Slide12.PNG" alt="Slide 12" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="Slides/Slide13.PNG" alt="Slide 13" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="Slides/Slide14.PNG" alt="Slide 14" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="Slides/Slide15.PNG" alt="Slide 15" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="Slides/Slide16.PNG" alt="Slide 16" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="Slides/Slide17.PNG" alt="Slide 17" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="Slides/Slide18.PNG" alt="Slide 18" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="Slides/Slide19.PNG" alt="Slide 19" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="Slides/Slide20.PNG" alt="Slide 20" width="100%">
+    </td>
+  </tr>
 </table>
-
----
